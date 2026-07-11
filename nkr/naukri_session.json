@@ -1,0 +1,259 @@
+{
+  "cookies": [
+    {
+      "name": "MYNAUKBMS[resolution]",
+      "value": "1280",
+      "domain": "www.naukri.com",
+      "path": "/nlogin",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_t_ds",
+      "value": "226a827d1783765680-16226a827d-0226a827d",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301680.235552,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "J",
+      "value": "0",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301724.062187,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_t_ds",
+      "value": "42341998771414299128-1783765680.500",
+      "domain": ".logs.infoedgeindia.com",
+      "path": "/",
+      "expires": 1815301680.522366,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bm_sv",
+      "value": "427B1756EC538E598FEBDD31FCD31D62~YAAQtPXSF4MBZkqfAQAATUO4UADgebmBXmA0Qw5yssINBmEzboIzlMVh/sZ4Y8toucND0FCCaFHs1UJsuyk4dBtbK3mX09XbD3mHW0iB8rHgt3XOtMrDTHoO9PfIR0br4pSlNtknOeObzqyqDAoxvwtTjU/fLs2Q0b1RgYEkriwIfcJaOAgCWBtuphLyCWs8+bdw/OHTcz7iKPn7Nmr9+sv5gMYS7OnVn9ExWDg0V0u4dxcWgDuaHaf52C66QXez~1",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1783772881.007417,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ak_bmsc",
+      "value": "867F7BA5AA84B76055DFA210A959CA63~000000000000000000000000000000~YAAQtPXSF9sBZkqfAQAAxEO4UADit37pBf0ap/fzUgKUNYgF32tA6IsRb4XPpuD6uwVMk/ORSE3Qbsrjpvaezv+iQYvyv213Xfsd+UqlyVSZfNCWiKKrBCiZwoq7kn50A880P00DgPvtj8GyXuPAeqNV5KexxEEWedn1N9IRncYvwJ9afMhhEH+ArA+Zy9Tst1WgE+qNcgvfYoBTsDNA7mrTuhQHO6MZxeGH9h+o5uacri5viLHFq6exrvX617BjZ2mDBp7ol4sK3LChD9TZeGwJYcDoOfZNoeezDPBGNhuVk5mHaqdLmfkPcuBpOoYCWW0nOehqJxU2gcOqN7WPDS5AW2psD/IgT1Za/jmva3McTuhnzgkLmB2jGO0mMRwA07AlArSjEtIMk6BmE/qIjEZm70D+uY2qGxVczlXO0fgMBUylHlJGphXSH7CQDScT+rdRbf7gmXiC6xi8aoYsZiW1LirWqnN1R+RKALcwueoxVkHV2NVZPbFOvIuxnhlYV4Y=",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1783772880.120221,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUlcEcEjCw0HBcd6sDbiZ86_fH-fUIYPQfodqoIRm5jwhXLOztFD7rUrslzA",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1818325681.744972,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.88230504.1783765682",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1818325723.200269,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.215015611.1783765681.1744152576.1783765695.1783765722",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1791541681,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nauk_at",
+      "value": "eyJraWQiOiIzIiwidHlwIjoiSldUIiwiYWxnIjoiUlM1MTIifQ.eyJkZXZpY2VUeXBlIjoiZDNza3QwcCIsInVkX3Jlc0lkIjoyMzIxNjEzODksInN1YiI6IjIyNTgxOTI0NCIsInVkX3VzZXJuYW1lIjoiZjE2NDg3MzU3OC4xODY3IiwidWRfaXNFbWFpbCI6dHJ1ZSwiaXNzIjoiSW5mb0VkZ2UgSW5kaWEgUHZ0LiBMdGQuIiwidXNlckFnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE0OS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiaXBBZHJlc3MiOiIxMDMuMTcxLjU1LjEzIiwidWRfaXNUZWNoT3BzTG9naW4iOmZhbHNlLCJ1c2VySWQiOjIyNTgxOTI0NCwic3ViVXNlclR5cGUiOiJqb2JzZWVrZXIiLCJ1c2VyU3RhdGUiOiJBVVRIRU5USUNBVEVEIiwidWRfaXNQYWlkQ2xpZW50IjpmYWxzZSwidWRfZW1haWxWZXJpZmllZCI6dHJ1ZSwidXNlclR5cGUiOiJqb2JzZWVrZXIiLCJzZXNzaW9uU3RhdFRpbWUiOiIyMDI2LTA3LTExVDE1OjU4OjQyIiwidWRfZW1haWwiOiJubnNoaW5kZThAZ21haWwuY29tIiwidXNlclJvbGUiOiJ1c2VyIiwiZXhwIjoxNzgzNzY5MzIyLCJ0b2tlblR5cGUiOiJhY2Nlc3NUb2tlbiIsImlhdCI6MTc4Mzc2NTcyMiwianRpIjoiM2FmZDhjY2Y2Mzg4NDk4ZmIzYjk1NDY3N2FlODBlYzkiLCJwb2RJZCI6InByb2QtNWJiYzZiYjU5Yi1rYm41YyJ9.PbgwbSgGcNpYjsASxjcNXeEsIFytxCj5A9PyxezMOkpHD8S-tJ3NnUPx-_XUyFGAqNh9rQ0nVi1SQLo3XE_mEt9kkkOsITCHj1weq30O8FFqmjCOoyP27ekof7QqkkQa4pQ0ejbEZyrmYcVpBNNNgWOK8evfp-5hPWwRmdyCm2zndvKzhApytPohhtZqnvoS8NTNZtUuvVrsWoBP9sKa6FSx4pURrPmyhuAXDIz5OAT9VuV9AQvz43xa1a_QrRNlEIDn2TtN3-1PeFE6qLMIPE75EKVJSwVRo2MdRWK6PcwqYCbMn1vu_KSZ_QWMIlKWNAwQh4nk39L4xEwSlKqtdg",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1783769322.441194,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nauk_rt",
+      "value": "3afd8ccf6388498fb3b954677ae80ec9",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301722.441343,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "is_login",
+      "value": "1",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1783769322.44141,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nauk_sid",
+      "value": "3afd8ccf6388498fb3b954677ae80ec9",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301722.441506,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nauk_otl",
+      "value": "3afd8ccf6388498fb3b954677ae80ec9",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301722.441557,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "NKWAP",
+      "value": "f78f1f489cbfb460e19a404b8894bcb66f86975cff94c1f5235b771cbb64a96ba17faea29e95a5a4~771aca994dc6078a0d71744a6a38e791864064567cbb44fe580cc7ff9d3d4e40~1~0",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301722.441623,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MYNAUKRI[UNID]",
+      "value": "7356132a75954fd28380942695706560",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301722.441667,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nauk_ps",
+      "value": "default",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301723.898262,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nauk_cs",
+      "value": "608",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1815301723.89838,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "HOWTORT",
+      "value": "ul=1783765722459&r=https%3A%2F%2Fwww.naukri.com%2Fnlogin%2Flogin&hd=1783765722634",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1783765842,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_K2YBNZVRLL",
+      "value": "GS2.1.s1783765681$o1$g1$t1783765723$j18$l0$h0",
+      "domain": ".naukri.com",
+      "path": "/",
+      "expires": 1818325723.199561,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.naukri.com",
+      "localStorage": [
+        {
+          "name": "tdsLogEpoch1_0",
+          "value": "1783765680339"
+        },
+        {
+          "name": "version_ub",
+          "value": "4"
+        },
+        {
+          "name": "eventName_ub",
+          "value": "\"gnbView\""
+        },
+        {
+          "name": "eventId_ub",
+          "value": "\"94445ae2-6b4a-6a04-8abe-f164a29483e5-1783765729443\""
+        },
+        {
+          "name": "cnid_ub",
+          "value": "\"7356132a75954fd28380942695706560\""
+        },
+        {
+          "name": "globalWidgetState-f164873578.1867",
+          "value": "{\"tagStateTTL\":1783794600000,\"ws\":{\"t2536_click_add_salary_breakup\":0,\"t5577_view\":0,\"t2970_click_submit-answer\":0,\"t2906_click_add_locality\":0,\"t4316_click_cancel\":0,\"t2772_click_complete\":0,\"t4170_click_submit\":0,\"t3094_view\":1,\"t7_click_skip\":0,\"t2683_view\":0,\"t6787_view\":0,\"t15_view\":1,\"t2536_view\":0,\"t5605_click_submit\":0,\"t6_click_skip\":0,\"t4476_click_download-app\":0,\"t5605_view\":0,\"t4346_click_register-now\":0,\"t5677_click_submit\":0,\"t4473_click_get-referral-link\":0,\"t912_view\":0,\"t3609_click_submit\":0,\"t4169_click_submit\":0,\"t15_click_submit\":0,\"t4617_click_submit\":0,\"t4475_click_download-app\":0,\"t4316_click_skip\":0,\"t2906_view\":0,\"t4259_click_enrol-for-free\":0,\"t3609_view\":0,\"t2683_click_submit\":0,\"t5834_view\":0,\"t6786_view\":0,\"t3373_click_submit\":0,\"t2536\":{\"click_add_salary_breakup\":0,\"view\":0},\"t5577\":{\"view\":0},\"t2970\":{\"click_submit-answer\":0,\"view\":1},\"t2906\":{\"click_add_locality\":0,\"view\":0},\"t4316\":{\"click_cancel\":0,\"click_skip\":0},\"t2772\":{\"click_complete\":0,\"view\":1},\"t4170\":{\"click_submit\":0},\"t3094\":{\"view\":2},\"t7\":{\"click_skip\":0},\"t2683\":{\"view\":0,\"click_submit\":0},\"t6787\":{\"view\":0},\"t15\":{\"view\":2,\"click_submit\":0},\"t5605\":{\"click_submit\":0,\"view\":0},\"t6\":{\"click_skip\":0},\"t4476\":{\"click_download-app\":0},\"t4346\":{\"click_register-now\":0},\"t5677\":{\"click_submit\":0},\"t4473\":{\"click_get-referral-link\":0},\"t912\":{\"view\":0},\"t3609\":{\"click_submit\":0,\"view\":0},\"t4169\":{\"click_submit\":0,\"view\":1},\"t4617\":{\"click_submit\":0},\"t4475\":{\"click_download-app\":0},\"t4259\":{\"click_enrol-for-free\":0},\"t5834\":{\"view\":0},\"t6786\":{\"view\":0},\"t3373\":{\"click_submit\":0},\"t914\":{\"view\":1},\"t2771\":{\"view\":1},\"t7622\":{\"view\":1},\"t7606\":{\"view\":1},\"t4167\":{\"view\":1},\"t2969\":{\"view\":1},\"t3095\":{\"view\":1},\"t2343\":{\"view\":1},\"t915\":{\"view\":1},\"t6498\":{\"view\":1},\"t1047\":{\"view\":1},\"t977\":{\"view\":1},\"t1249\":{\"view\":1},\"t4116\":{\"view\":1}}}"
+        },
+        {
+          "name": "deviceId_ub",
+          "value": "\"94445ae2-6b4a-6a04-8abe-f164a29483e5\""
+        },
+        {
+          "name": "chatbot_ts",
+          "value": "{\"dashboard\":{\"dashboardBot\":1783708200000}}"
+        },
+        {
+          "name": "uniqueDid_ub",
+          "value": "\"94445ae2-6b4a-6a04-8abe-f164a29483e5-1783765680983\""
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gsid_dc\":{\"value\":{\"joinId\":\"WOauuYsHiZEPLhQ6XB8lGvjR7mvuWQ5PlA\",\"lastJoinedTimeMs\":1783765681329},\"expires\":1783765981329},\"gcl_ctr\":{\"value\":{\"value\":2,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1783765723124},\"expires\":1791541723124}}"
+        },
+        {
+          "name": "globalWidgetState",
+          "value": "{\"ws\":{\"t5577_view\":0}}"
+        },
+        {
+          "name": "widgets-[ni-desktop-dashboard-v2]-c1-f164873578.1867",
+          "value": "{\"imd\":{\"top-comp-wdgt\":{\"topCompWdgt\":{\"idx\":0}},\"right-section-wdgts\":{\"pollWdgts\":{\"idx\":6},\"inventory-5\":{\"idx\":0},\"whatsAppOptin\":{\"idx\":0}},\"top-banner-wdgt\":{\"inventory-1\":{\"idx\":3},\"inventory-2\":{\"idx\":53}},\"belly-wdgts\":{\"inventory-2\":{\"idx\":0},\"inventory-1\":{\"idx\":0}},\"ff-inventory\":{\"inventory-1\":{\"idx\":0}},\"bottom-wdgts\":{\"inventory-2\":{\"idx\":0},\"inventory-1\":{\"idx\":0}},\"s2j-non-premium-user-wdgts\":{\"inventory-1\":{\"idx\":0}},\"resume360\":{\"inventory-1\":{\"idx\":4}}},\"ts\":{\"ih\":null,\"ttl\":28876,\"rts\":1783765723927},\"wmd\":{\"naukri-top-comp-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"naukri-top-comp-dashboard-wdgt_v1\":{\"fts\":1783765723929},\"ni-desktop-dashboard-jobagent-actv1-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-jobagent-realtime-collatedv1-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-jobagent-pausedv1-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-jobagent-exit-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-auto-poll-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-pharma-poll-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-oilandgas-poll-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-bpo-convo-poll-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-sales-convo-poll-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-infra-construction-poll-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-js-status-poll-wdgt_v0\":{\"fts\":1783765723929},\"ni-chatbot-appraisal-cycle-poll-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-minis-desktop-discovery-home-wdgt_v0\":{\"fts\":1783765723929},\"naukri-peer-insights-wdgt_v0\":{\"fts\":1783765723929},\"fraud-alert-wdgt_v2\":{\"fts\":1783765723929},\"whatsapp-wdgt_v1\":{\"fts\":1783765723929},\"naukri-qr-scan-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"s2j-premium-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-post-purchase-360-carousel-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-naukripro-free-trail-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-bootcamp-pre-register-wdgt_v1\":{\"fts\":1783765723929},\"ni-desktop-bootcamp-pre-register-wdgt_v2\":{\"fts\":1783765723929},\"ni-desktop-naukripro-pre-purchase-dashboard-animation-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-during-visit-event-wow26-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-salary-insights-wow26-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-during-event-rewards-wow26-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-during-event-share-wow26-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-enrolment-companies-wow26-widget_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-share-wdgt-wow26_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-hospitality-cv-parser-dynamicform_v0\":{\"fts\":1783765723929},\"ni-desktop-marketing-communication-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-ux-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-teaching-training-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-human-resources-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-administration-facilities-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-security-services-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-project-program-management-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-legal-regulatory-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-consulting-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-research-development-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-quality-assurance-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-construction-site-engineering-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-procurement-supply-chain-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-finance-accounting-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-bfsi-investments-trading-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-editable-widget-segmented-profile-els_v0\":{\"fts\":1783765723929},\"ni-desktop-editable-widget-segmented-profile-els-fresher_v0\":{\"fts\":1783765723929},\"ni-desktop-ew25-event-live-widget_v0\":{\"fts\":1783765723929},\"ni-desktop-ew25-enrolment-widget_v0\":{\"fts\":1783765723929},\"ni-desktop-editable-widget-hospitality-segment_v0\":{\"fts\":1783765723929},\"ni-desktop-ew25-referral-widget_v0\":{\"fts\":1783765723929},\"ni-desktop-iti-editable-widget_v0\":{\"fts\":1783765723929},\"ni-desktop-ptw25-event-live-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-ptw25-invite-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-ptw25-reward-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-pro-talent-week-enrollment-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-pro-talent-week-referral-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-naukri-pro-dashboard-pre-purchase-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-naukri-pro-dashboard-pre-purchase-exp1-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-naukripro-pre-purchase-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-visit-event-wow26_v0\":{\"fts\":1783765723929},\"ni-desktop-naukri-pro-dashboard-pre-purchase-variant2-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-naukri-pro-dashboard-post-purchase-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-bfsi-cv-parser-dynamicform_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-els-cv-parser-dynamicform_v0\":{\"fts\":1783765723929},\"ni-desktop-editable-widget-diversity-womenonbreak_v0\":{\"fts\":1783765723929},\"ni-desktop-womensday-coding-contest-wow25_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-visit-event-wow25_v0\":{\"fts\":1783765723929},\"ni-desktop-abeca-banner-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-salary-insights-wow25_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-ai-interview-wow25_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-mentorship-wow25_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-share-wow25_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-enrolment-wow25-widget_v0\":{\"fts\":1783765723929},\"ni-desktop-womens-day-referral-wow25-widget_v0\":{\"fts\":1783765723929},\"ni-desktop-editable-widget-diversity-military_v0\":{\"fts\":1783765723929},\"ni-desktop-editable-widget-diversity-disability_v0\":{\"fts\":1783765723929},\"ni-desktop-bpo-editable-widget-segmented-with-prefilled-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-bpo-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-oilandgas-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-bfsi-editable-widget-segmented-with-prefilled-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-bfsi-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-infra-and-construction-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-sales-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-auto-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-doctor-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-nurse-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-pharmacist-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-pharma-editable-widget-segmented-profile_v0\":{\"fts\":1783765723929},\"ni-desktop-parsed-profile-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-profile-update-exp-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-mock-interview-no-tag_v0\":{\"fts\":1783765723929},\"ni-desktop-power-profile-prepurchase-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-power-profile-postpurchase-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-mock-interview-w-tag_v0\":{\"fts\":1783765723929},\"ni-desktop-mock-interview-cta-free_v0\":{\"fts\":1783765723929},\"ni-desktop-mock-interview-cta-practice_v0\":{\"fts\":1783765723929},\"ni-desktop-expert-resume-help_v0\":{\"fts\":1783765723929},\"ni-desktop-expert-resume-marketing-wdgt_v0\":{\"fts\":1783765723929},\"desktop-ab-top-comp-announcement-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-v2_top-banner-wdgt_inventory-4_poll_v0\":{\"fts\":1783765724068},\"ni-desktop-potd-wdgt_v0\":{\"fts\":1783765723929},\"naukri-dashboard-ff-belly-widget_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-iti-wdgt_v0\":{\"fts\":1783765723929},\"naukri-ab-salary-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"nps-wdgt_v1\":{\"fts\":1783765723929},\"ni-desktop-add-salary-breakup-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-add-locality-wdgt_v0\":{\"fts\":1783765723929},\"ab-company-review-2024-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-v2_mnj-dashboard-diversity-ads_inventory-1_v0\":{\"fts\":1783765723929},\"ni-desktop-naukripro-animation-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"naukri-dashboard-ff-widget_v0\":{\"fts\":1783765723929},\"naukri-interview-experiences-wdgt_v0\":{\"fts\":1783765723929},\"naukri-interview-questions-wdgt_v1\":{\"fts\":1783765723929},\"ni-desktop-coding-ques-code360_v0\":{\"fts\":1783765723929},\"mnj-testimonial-wdgt_v0\":{\"fts\":1783765723929},\"s2j-non-premium-user-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dashboard-naukripro-nps-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dpdp-wdgt_v0\":{\"fts\":1783765723929},\"revival-welcome-back-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-n360pro-post-purchase-popup-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-nps-dashboard-wdgt_v0\":{\"fts\":1783765723929},\"desktop-ff-mock-interview-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-short-courses-skill-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-short-courses-skill-wdgt_v1\":{\"fts\":1783765723929},\"desktop-dash-resume-ai-draft-wdgt_v0\":{\"fts\":1783765723929},\"desktop-dash-resume-ai-high-wdgt_v0\":{\"fts\":1783765723929},\"desktop-dash-resume-ai-low-wdgt_v0\":{\"fts\":1783765723929},\"desktop-dash-resume-ai-analyze-wdgt_v0\":{\"fts\":1783765723929},\"ni-desktop-dash-interviewpro-miactivationv1_v0\":{\"fts\":1783765723929},\"ni-desktop-dash-interviewpro-cqbactivationv1_v0\":{\"fts\":1783765723929},\"ni-desk-mock-interview-dash-wdgt_v0\":{\"fts\":1783765723929}}}"
+        }
+      ]
+    }
+  ]
+}

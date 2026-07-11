@@ -1,0 +1,30 @@
+# Node modules
+/nkr/node_modules/
+
+# Playwright browser downloads and temp state
+/nkr/.cache/
+
+# IDE settings
+/.idea/
+/nkr/.idea/
+*.iml
+
+# Logs and debug data
+/nkr/debug_*.html
+/nkr/debug_*.png
+/nkr/debug_page.html
+/nkr/debug_screenshot.png
+
+# Generated CSV / JSON outputs
+/nkr/jobs.csv
+/nkr/jobs.csv~
+/nkr/shortlist.csv
+/nkr/apply_run_summary.csv
+/nkr/applied_jobs.json
+
+# Local browser/session state
+/nkr/naukri_session.json
+
+# OS files
+.DS_Store
+Thumbs.db

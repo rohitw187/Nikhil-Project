@@ -71,15 +71,58 @@ function saveAppliedLog(set) {
   fs.writeFileSync(APPLIED_LOG, JSON.stringify([...set], null, 2));
 }
 
+async function findApplyButton(page) {
+  const externalSelectors = [
+    'text=/Apply on company(\\s|-)?site/i',
+    'button#company-site-button',
+    '.company-site-button',
+    'button:has-text("Apply on company site")',
+    'a:has-text("Apply on company site")',
+    '[aria-label*="company site"]',
+    '[class*="company-site"]'
+  ];
+
+  const applySelectors = [
+    'button#apply-button',
+    'button.apply-button',
+    'a#apply-button',
+    'button:has-text("Apply Now")',
+    'a:has-text("Apply Now")',
+    'button:has-text("Apply")',
+    'a:has-text("Apply")',
+    'button[aria-label*="Apply"]',
+    'a[aria-label*="Apply"]',
+    'button[id*="apply"]',
+    'a[id*="apply"]',
+    'button[class*="apply"]',
+    'a[class*="apply"]',
+    'button[data-apply]',
+    'a[data-apply]'
+  ];
+
+  const externalBtn = await page.$(externalSelectors.join(','));
+  const candidates = await page.$$(applySelectors.join(','));
+
+  for (const el of candidates) {
+    const text = (await el.innerText() || '').trim().toLowerCase();
+    if (!text) continue;
+    if (text.includes('company site')) continue;
+    if (text.includes('apply')) {
+      return { applyBtn: el, externalBtn };
+    }
+  }
+
+  return { applyBtn: candidates[0] || null, externalBtn };
+}
+
 async function tryApply(page, job, live) {
   await page.goto(job.link, { waitUntil: 'domcontentloaded' });
   await page.waitForTimeout(2500);
 
-  // Look for Naukri's native apply button (not "Apply on company site")
-  const applyBtn = await page.$('button#apply-button, button.apply-button, a#apply-button');
-  const externalBtn = await page.$('text=Apply on company site');
+  const { applyBtn, externalBtn } = await findApplyButton(page);
+  const onlyExternal = !!externalBtn && !applyBtn;
 
-  if (externalBtn || !applyBtn) {
+  if (onlyExternal || !applyBtn) {
     const safeId = job.link.split('-').pop().replace(/[^a-z0-9]/gi, '');
     const shotPath = `debug_apply_${safeId}.png`;
     const htmlPath = `debug_apply_${safeId}.html`;
@@ -88,7 +131,7 @@ async function tryApply(page, job, live) {
     console.log(`  [DEBUG] saved ${shotPath} and ${htmlPath} for inspection`);
   }
 
-  if (externalBtn) {
+  if (onlyExternal) {
     return { status: 'skipped', reason: 'external company-site apply, not automated' };
   }
 
